@@ -89,6 +89,14 @@ Exit code `0` on success, `2` on failure.
 - `ForceDeleteApp.exe` and the three WebView2 DLLs are build artifacts (gitignored). The DLLs come from Microsoft's NuGet package and are not redistributed here.
 - Antivirus software may flag the tool: it uses `takeown`, `icacls`, process termination and rename tricks. The source is here to read, and you can build it yourself.
 
+## About This Project
+
+This code was written by an **AI coding agent** (driven by DeepSeek Harness): requirements, implementation, security hardening, testing, this README and the publishing to GitHub were all done by the agent. Humans set the goals, made the calls and signed off on the results.
+
+It shows in places: the comments and docs are wordier than a person would bother with, a small tool lives in a couple of big files (`server.mjs` 773 lines, `index.html` 800 lines), and nearly every change came with a verification pass. That is how the agent works, not a deliberate style choice.
+
+It is still just code — review it, file issues, send PRs.
+
 ## Disclaimer
 
 This tool **permanently deletes** files — no Recycle Bin, no undo. Double-check the target path and keep backups of anything important. The authors take no responsibility for data loss or system damage caused by misuse. Do not use it on critical system files.
